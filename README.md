@@ -1,4 +1,4 @@
-t41wirelessBeatMachine
+xbeeWirelessBeatMachine
 ======================
 
 A drum beat machine that uses Teensy 4.1, Raspberry Pi 4 (B), and XBee Series 3 wireless communication modules.
