@@ -34,7 +34,8 @@ Hardware
 
 Instructions
 ------------
-Sample Setup
+**Sample Setup**
+
 ![Host Software](/img/host_software.png)
 
 Device Profile: Shows the configuration of each device in the network.
@@ -48,7 +49,8 @@ Beat Profile: Displays the status of the beat machine (playing = true/false), th
 individual beat (enabled = true/false, and sound = sound name). Updates when Play Beat button has been pressed on the beat 
 machine.
 
-Beat Configuration, Playing/Stopping Beats, and Finger Drumming
+**Beat Configuration, Playing/Stopping Beats, and Finger Drumming**
+
 ![Breadboard](/img/beats_plus_pads_hardware.jpg)
 
 Overview: The LCD menu uses a two-button system for navigation and option selection. One button is used for forward scroll 
