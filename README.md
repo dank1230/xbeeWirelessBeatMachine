@@ -33,11 +33,12 @@ Hardware
 
 ![Pi](/img/host_hardware.jpg)
 
-![Pi Software](/img/host_software.png)
-
 Instructions
 ------------
 ### Sample Setup
+
+![Pi Software](/img/host_software.png)
+
 **Device Profile:** Shows the configuration of each device in the network.
 
 **Sound Profile:** Used to select the music file for each sound. Press “Update Sounds” once all sound files have been selected 
