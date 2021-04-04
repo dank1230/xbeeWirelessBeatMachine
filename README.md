@@ -29,15 +29,15 @@ Hardware
 
 ![Breadboard](/img/beats_plus_pads_hardware.jpg)
 
-![Schematic](/img/beats_plus_pads_schematic.png)
-
-![Pi](/img/host_hardware.jpg)
+![Schematic](/img/beats_plus_pads_schematic.jpg)
 
 Instructions
 ------------
 ### Sample Setup
 
 ![Pi Software](/img/host_software.png)
+
+To setup the sound samples, connect the XBee USB adapter board to the raspberry pi via USB or GPIO. Then use the GUI shown above (host.py) to set the configuration settings described below.
 
 **Device Profile:** Shows the configuration of each device in the network.
 
